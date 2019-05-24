@@ -1,5 +1,3 @@
-
-
 **1 - Execute o comando**
 
 `$ composer create-project --prefer-dist laravel/laravel nome_projeto`

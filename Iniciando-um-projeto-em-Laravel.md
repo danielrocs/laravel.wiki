@@ -10,14 +10,33 @@ DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=onewinner
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=password
+
+ou troque para sqlite para testes
+DB_CONNECTION=sqlite
+#DB_HOST=127.0.0.1
+#DB_PORT=3306
+#DB_DATABASE=onewinner
+#DB_USERNAME=root
+#DB_PASSWORD=password
 ```
 
-**3 - Ative o sistema de login do laravel**
+**3 - Ativa a view do sistema de login do laravel**
 
 `$ php artisan make:auth`
 
 **4 - Crie as tabelas**
 
 `$ php artisan migrate`
+
+Caso utilize o sqlite
+
+`$ touch database\database.sqlite`
+
+5 - Adicione o pacote de tradução Laravel-lang
+
+`$ composer require caouecs/laravel-lang:~4.0`
+
+
+
 

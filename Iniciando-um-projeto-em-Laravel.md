@@ -33,9 +33,20 @@ Caso utilize o sqlite
 
 `$ touch database\database.sqlite`
 
-5 - Adicione o pacote de tradução Laravel-lang
+**5 - Adicione o pacote de tradução Laravel-lang se necessário**
 
 `$ composer require caouecs/laravel-lang:~4.0`
+
+Para configurar a localização configure o arquivo **config/app.php** localize 
+```
+'locale' => 'en'
+// troque para
+'locale' => 'pt-BR'
+```
+
+Para adicionar os traduções no código fonte utilize **{{trans(auth.email)}}** o auth.email se refere ao arquivo **auth.php** localizado na pasta **resources/lang/pt-BR/auth.php** com a variável email 
+
+`'email' => 'E-mail'`
 
 
 

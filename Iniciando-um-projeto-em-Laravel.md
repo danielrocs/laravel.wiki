@@ -48,6 +48,17 @@ Para adicionar os traduções no código fonte utilize **{{trans(auth.email)}}**
 
 `'email' => 'E-mail'`
 
+**6 - Adicione o pacote Laravel IDE Helper**
 
+`$ composer require --dev barryvdh/laravel-ide-helper`
 
-
+In Laravel, instead of adding the service provider in the config/app.php file, you can add the following code to your app/Providers/AppServiceProvider.php file, within the register() method:
+```
+public function register()
+{
+    if ($this->app->environment() !== 'production') {
+        $this->app->register(\Barryvdh\LaravelIdeHelper\IdeHelperServiceProvider::class);
+    }
+    // ...
+}
+```

@@ -48,7 +48,7 @@ Para adicionar os traduções no código fonte utilize **{{trans(auth.email)}}**
 
 `'email' => 'E-mail'`
 
-**6 - Adicione o pacote Laravel IDE Helper**
+**6 - Adicione o pacote Laravel IDE Helper se necessário**
 
 `$ composer require --dev barryvdh/laravel-ide-helper`
 
@@ -62,3 +62,8 @@ public function register()
     // ...
 }
 ```
+**7 - Adicione o pacote para autenticação Passport**
+
+https://laravel.com/docs/5.8/passport
+
+`composer require laravel/passport`
